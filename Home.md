@@ -11,7 +11,7 @@ This is a project that I have started to help me do file analysis for file syste
 
 ## Recent changes
 
-I have recently added a progress bar to the ‘Created’ script, this will be added to the ‘Modified’ script shortly.
+I have recently added a progress bar has been added to the created and modified scripts.
 
 ## Short term planned changes
 
