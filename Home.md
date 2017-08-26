@@ -20,7 +20,7 @@ Single pass scan for breakdown of files and directories.
 
 ## Future changes
 
-* Average file size
-* Max file size
+* Average file size -done
+* Max file size -done
 * Break down of files by extension
 * Directory tree
