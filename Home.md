@@ -4,8 +4,7 @@ This is a project that I have started to help me do file analysis for file syste
 
 ## Current scripts
 
-1. File Breakdown- Created, this scans the file system and creates a percentage breakdown of the age of the files. 
-2. File Breakdown- Modified, this is the same as the modified version but does this by the date modified. 
+1. File Breakdown- shows capacity of file system, percentage of files in three time frames, 1 week, 1 month, 1-6 months and 6+ months based on the following; last access, last written and created. It also shows the average file size and the largest file capacity though the latter isn't working correctly at the moment.
 3. File information- Long, this provides the total used capacity of the file system, total files, total folders and max path length. It is designed to read a text file with the list of shares on each line so multiple disks and shares can be scanned. It also outputs the findings into a text file. 
 4. File information- Short, this does the same as the long version but only shows the total amount of files. I’ve done this as the long version has to scan the file system twice.
 
