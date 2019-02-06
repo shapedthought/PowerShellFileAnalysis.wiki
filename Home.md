@@ -8,20 +8,10 @@ This is a project that I have started to help me do file analysis for file syste
 2. File information- Long, this provides the total used capacity of the file system, total files, total folders and max path length. It is designed to read a text file with the list of shares on each line so multiple disks and shares can be scanned. It also outputs the findings into a text file. 
 3. File information- Short, this does the same as the long version but only shows the total amount of files. I’ve done this as the long version has to scan the file system twice.
 
-## Recent changes
-
-I have recently added a progress bar has been added to the created and modified scripts.
-
-## Short term planned changes
-
-I am planning to add the ability to do pre-scan to determine the capacity of the file system and quantity of files. It will then let you opt to reduce the scope of the scan if only a sub-section is needed. This will be more useful when I add some of the changes below.
-
-Single pass scan for breakdown of files and directories.
 
 ## Future changes
 
 * Average file size -done
 * Max file size -done
 * Break down of files by extension- done
-* Directory tree
 * Break down of capacity by extension
